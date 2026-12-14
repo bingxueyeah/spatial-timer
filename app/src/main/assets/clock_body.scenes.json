@@ -1,0 +1,2008 @@
+{
+  "activeScenePath": "Sources/Scenes/Hi.usda",
+  "detail": "full",
+  "scenes": [
+    {
+      "bundlePath": "Sources/Scenes/Hi.usda",
+      "container": {
+        "appContainer": "Stage",
+        "bounded": false,
+        "contentHost": null,
+        "coordinateSystem": "right-handed, meters",
+        "editorType": "Stage",
+        "isDefault": false,
+        "showUISample": false,
+        "sizeDp": null,
+        "sizeMeters": null,
+        "source": "editor-viewport-container-settings",
+        "spaceRequirement": "FullSpace",
+        "unit": "DevicePoint",
+        "usageHint": "Use Stage for immersive unbounded 3D content."
+      },
+      "entities": [
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "ClockHousing",
+          "parentPath": "Root",
+          "path": "Root/ClockHousing",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/Hi/Root/ClockHousing/DefaultMaterial",
+                "type": "PHYSICALLY_BASED"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              -0.01600000075995922
+            ],
+            "rotation": [
+              0.7071067690849304,
+              0,
+              0,
+              0.7071067690849304
+            ],
+            "scale": [
+              1.600000023841858,
+              0.2750000059604645,
+              1.600000023841858
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "DefaultMaterial",
+          "parentPath": "Root/ClockHousing",
+          "path": "Root/ClockHousing/DefaultMaterial",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/Hi/Root/ClockHousing/DefaultMaterial",
+                "type": "PHYSICALLY_BASED"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "ClockTrim",
+          "parentPath": "Root",
+          "path": "Root/ClockTrim",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/Hi/Root/ClockTrim/DefaultMaterial",
+                "type": "PHYSICALLY_BASED"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0.01600000075995922
+            ],
+            "rotation": [
+              0.7071067690849304,
+              0,
+              0,
+              0.7071067690849304
+            ],
+            "scale": [
+              1.5049999952316284,
+              0.03999999910593033,
+              1.5049999952316284
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "DefaultMaterial",
+          "parentPath": "Root/ClockTrim",
+          "path": "Root/ClockTrim/DefaultMaterial",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/Hi/Root/ClockTrim/DefaultMaterial",
+                "type": "PHYSICALLY_BASED"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "ClockDial",
+          "parentPath": "Root",
+          "path": "Root/ClockDial",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/Hi/Root/ClockDial/DefaultMaterial",
+                "type": "PHYSICALLY_BASED"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0.023000000044703484
+            ],
+            "rotation": [
+              0.7071067690849304,
+              0,
+              0,
+              0.7071067690849304
+            ],
+            "scale": [
+              1.4199999570846558,
+              0.029999999329447746,
+              1.4199999570846558
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "DefaultMaterial",
+          "parentPath": "Root/ClockDial",
+          "path": "Root/ClockDial/DefaultMaterial",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/Hi/Root/ClockDial/DefaultMaterial",
+                "type": "PHYSICALLY_BASED"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "Tick0",
+          "parentPath": "Root",
+          "path": "Root/Tick0",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/Hi/Root/Tick0/DefaultMaterial",
+                "type": "PHYSICALLY_BASED"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              0,
+              0.12399999797344208,
+              0.029999999329447746
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0.03500000014901161,
+              0.09000000357627869,
+              0.02500000037252903
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "DefaultMaterial",
+          "parentPath": "Root/Tick0",
+          "path": "Root/Tick0/DefaultMaterial",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/Hi/Root/Tick0/DefaultMaterial",
+                "type": "PHYSICALLY_BASED"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "Tick1",
+          "parentPath": "Root",
+          "path": "Root/Tick1",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/Hi/Root/Tick1/DefaultMaterial",
+                "type": "PHYSICALLY_BASED"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              0.06199999898672104,
+              0.10738714784383774,
+              0.029999999329447746
+            ],
+            "rotation": [
+              0,
+              0,
+              -0.258819043636322,
+              0.9659258127212524
+            ],
+            "scale": [
+              0.03500000014901161,
+              0.09000000357627869,
+              0.02500000037252903
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "DefaultMaterial",
+          "parentPath": "Root/Tick1",
+          "path": "Root/Tick1/DefaultMaterial",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/Hi/Root/Tick1/DefaultMaterial",
+                "type": "PHYSICALLY_BASED"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "Tick2",
+          "parentPath": "Root",
+          "path": "Root/Tick2",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/Hi/Root/Tick2/DefaultMaterial",
+                "type": "PHYSICALLY_BASED"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              0.10738714784383774,
+              0.06199999898672104,
+              0.029999999329447746
+            ],
+            "rotation": [
+              0,
+              0,
+              -0.5,
+              0.8660253882408142
+            ],
+            "scale": [
+              0.03500000014901161,
+              0.09000000357627869,
+              0.02500000037252903
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "DefaultMaterial",
+          "parentPath": "Root/Tick2",
+          "path": "Root/Tick2/DefaultMaterial",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/Hi/Root/Tick2/DefaultMaterial",
+                "type": "PHYSICALLY_BASED"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "Tick3",
+          "parentPath": "Root",
+          "path": "Root/Tick3",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/Hi/Root/Tick3/DefaultMaterial",
+                "type": "PHYSICALLY_BASED"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              0.12399999797344208,
+              7.592809956632449e-18,
+              0.029999999329447746
+            ],
+            "rotation": [
+              0,
+              0,
+              -0.7071067690849304,
+              0.7071067690849304
+            ],
+            "scale": [
+              0.03500000014901161,
+              0.09000000357627869,
+              0.02500000037252903
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "DefaultMaterial",
+          "parentPath": "Root/Tick3",
+          "path": "Root/Tick3/DefaultMaterial",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/Hi/Root/Tick3/DefaultMaterial",
+                "type": "PHYSICALLY_BASED"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "Tick4",
+          "parentPath": "Root",
+          "path": "Root/Tick4",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/Hi/Root/Tick4/DefaultMaterial",
+                "type": "PHYSICALLY_BASED"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              0.10738714784383774,
+              -0.06199999898672104,
+              0.029999999329447746
+            ],
+            "rotation": [
+              0,
+              0,
+              -0.866025447845459,
+              0.4999999701976776
+            ],
+            "scale": [
+              0.03500000014901161,
+              0.09000000357627869,
+              0.02500000037252903
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "DefaultMaterial",
+          "parentPath": "Root/Tick4",
+          "path": "Root/Tick4/DefaultMaterial",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/Hi/Root/Tick4/DefaultMaterial",
+                "type": "PHYSICALLY_BASED"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "Tick5",
+          "parentPath": "Root",
+          "path": "Root/Tick5",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/Hi/Root/Tick5/DefaultMaterial",
+                "type": "PHYSICALLY_BASED"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              0.06199999898672104,
+              -0.10738714784383774,
+              0.029999999329447746
+            ],
+            "rotation": [
+              0,
+              0,
+              -0.9659258127212524,
+              0.2588190734386444
+            ],
+            "scale": [
+              0.03500000014901161,
+              0.09000000357627869,
+              0.02500000037252903
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "DefaultMaterial",
+          "parentPath": "Root/Tick5",
+          "path": "Root/Tick5/DefaultMaterial",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/Hi/Root/Tick5/DefaultMaterial",
+                "type": "PHYSICALLY_BASED"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "Tick6",
+          "parentPath": "Root",
+          "path": "Root/Tick6",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/Hi/Root/Tick6/DefaultMaterial",
+                "type": "PHYSICALLY_BASED"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              1.5185619913264897e-17,
+              -0.12399999797344208,
+              0.029999999329447746
+            ],
+            "rotation": [
+              0,
+              0,
+              -1,
+              -4.371138828673793e-8
+            ],
+            "scale": [
+              0.03500000014901161,
+              0.09000000357627869,
+              0.02500000037252903
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "DefaultMaterial",
+          "parentPath": "Root/Tick6",
+          "path": "Root/Tick6/DefaultMaterial",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/Hi/Root/Tick6/DefaultMaterial",
+                "type": "PHYSICALLY_BASED"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "Tick7",
+          "parentPath": "Root",
+          "path": "Root/Tick7",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/Hi/Root/Tick7/DefaultMaterial",
+                "type": "PHYSICALLY_BASED"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              -0.06199999898672104,
+              -0.10738714784383774,
+              0.029999999329447746
+            ],
+            "rotation": [
+              0,
+              0,
+              -0.9659258127212524,
+              -0.258819043636322
+            ],
+            "scale": [
+              0.03500000014901161,
+              0.09000000357627869,
+              0.02500000037252903
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "DefaultMaterial",
+          "parentPath": "Root/Tick7",
+          "path": "Root/Tick7/DefaultMaterial",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/Hi/Root/Tick7/DefaultMaterial",
+                "type": "PHYSICALLY_BASED"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "Tick8",
+          "parentPath": "Root",
+          "path": "Root/Tick8",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/Hi/Root/Tick8/DefaultMaterial",
+                "type": "PHYSICALLY_BASED"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              -0.10738714784383774,
+              -0.06199999898672104,
+              0.029999999329447746
+            ],
+            "rotation": [
+              0,
+              0,
+              -0.8660253882408142,
+              -0.5000000596046448
+            ],
+            "scale": [
+              0.03500000014901161,
+              0.09000000357627869,
+              0.02500000037252903
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "DefaultMaterial",
+          "parentPath": "Root/Tick8",
+          "path": "Root/Tick8/DefaultMaterial",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/Hi/Root/Tick8/DefaultMaterial",
+                "type": "PHYSICALLY_BASED"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "Tick9",
+          "parentPath": "Root",
+          "path": "Root/Tick9",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/Hi/Root/Tick9/DefaultMaterial",
+                "type": "PHYSICALLY_BASED"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              -0.12399999797344208,
+              -2.2778429869897346e-17,
+              0.029999999329447746
+            ],
+            "rotation": [
+              0,
+              0,
+              -0.7071067690849304,
+              -0.7071067690849304
+            ],
+            "scale": [
+              0.03500000014901161,
+              0.09000000357627869,
+              0.02500000037252903
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "DefaultMaterial",
+          "parentPath": "Root/Tick9",
+          "path": "Root/Tick9/DefaultMaterial",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/Hi/Root/Tick9/DefaultMaterial",
+                "type": "PHYSICALLY_BASED"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "Tick10",
+          "parentPath": "Root",
+          "path": "Root/Tick10",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/Hi/Root/Tick10/DefaultMaterial",
+                "type": "PHYSICALLY_BASED"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              -0.10738714784383774,
+              0.06199999898672104,
+              0.029999999329447746
+            ],
+            "rotation": [
+              0,
+              0,
+              -0.5000000596046448,
+              -0.8660253882408142
+            ],
+            "scale": [
+              0.03500000014901161,
+              0.09000000357627869,
+              0.02500000037252903
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "DefaultMaterial",
+          "parentPath": "Root/Tick10",
+          "path": "Root/Tick10/DefaultMaterial",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/Hi/Root/Tick10/DefaultMaterial",
+                "type": "PHYSICALLY_BASED"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "Tick11",
+          "parentPath": "Root",
+          "path": "Root/Tick11",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/Hi/Root/Tick11/DefaultMaterial",
+                "type": "PHYSICALLY_BASED"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              -0.06199999898672104,
+              0.10738714784383774,
+              0.029999999329447746
+            ],
+            "rotation": [
+              0,
+              0,
+              -0.2588191330432892,
+              -0.9659258127212524
+            ],
+            "scale": [
+              0.03500000014901161,
+              0.09000000357627869,
+              0.02500000037252903
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "DefaultMaterial",
+          "parentPath": "Root/Tick11",
+          "path": "Root/Tick11/DefaultMaterial",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/Hi/Root/Tick11/DefaultMaterial",
+                "type": "PHYSICALLY_BASED"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        }
+      ],
+      "entityCount": 30,
+      "guid": "d973cb45-b70d-4a85-8cfe-073269bfd48c",
+      "hierarchy": [
+        {
+          "active": true,
+          "children": [
+            {
+              "active": true,
+              "children": [],
+              "name": "DefaultMaterial",
+              "path": "Root/ClockHousing/DefaultMaterial",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "name": "ClockHousing",
+          "path": "Root/ClockHousing",
+          "transform": {
+            "position": [
+              0,
+              0,
+              -0.01600000075995922
+            ],
+            "rotation": [
+              0.7071067690849304,
+              0,
+              0,
+              0.7071067690849304
+            ],
+            "scale": [
+              1.600000023841858,
+              0.2750000059604645,
+              1.600000023841858
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "children": [
+            {
+              "active": true,
+              "children": [],
+              "name": "DefaultMaterial",
+              "path": "Root/ClockTrim/DefaultMaterial",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "name": "ClockTrim",
+          "path": "Root/ClockTrim",
+          "transform": {
+            "position": [
+              0,
+              0,
+              0.01600000075995922
+            ],
+            "rotation": [
+              0.7071067690849304,
+              0,
+              0,
+              0.7071067690849304
+            ],
+            "scale": [
+              1.5049999952316284,
+              0.03999999910593033,
+              1.5049999952316284
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "children": [
+            {
+              "active": true,
+              "children": [],
+              "name": "DefaultMaterial",
+              "path": "Root/ClockDial/DefaultMaterial",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "name": "ClockDial",
+          "path": "Root/ClockDial",
+          "transform": {
+            "position": [
+              0,
+              0,
+              0.023000000044703484
+            ],
+            "rotation": [
+              0.7071067690849304,
+              0,
+              0,
+              0.7071067690849304
+            ],
+            "scale": [
+              1.4199999570846558,
+              0.029999999329447746,
+              1.4199999570846558
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "children": [
+            {
+              "active": true,
+              "children": [],
+              "name": "DefaultMaterial",
+              "path": "Root/Tick0/DefaultMaterial",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "name": "Tick0",
+          "path": "Root/Tick0",
+          "transform": {
+            "position": [
+              0,
+              0.12399999797344208,
+              0.029999999329447746
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0.03500000014901161,
+              0.09000000357627869,
+              0.02500000037252903
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "children": [
+            {
+              "active": true,
+              "children": [],
+              "name": "DefaultMaterial",
+              "path": "Root/Tick1/DefaultMaterial",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "name": "Tick1",
+          "path": "Root/Tick1",
+          "transform": {
+            "position": [
+              0.06199999898672104,
+              0.10738714784383774,
+              0.029999999329447746
+            ],
+            "rotation": [
+              0,
+              0,
+              -0.258819043636322,
+              0.9659258127212524
+            ],
+            "scale": [
+              0.03500000014901161,
+              0.09000000357627869,
+              0.02500000037252903
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "children": [
+            {
+              "active": true,
+              "children": [],
+              "name": "DefaultMaterial",
+              "path": "Root/Tick2/DefaultMaterial",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "name": "Tick2",
+          "path": "Root/Tick2",
+          "transform": {
+            "position": [
+              0.10738714784383774,
+              0.06199999898672104,
+              0.029999999329447746
+            ],
+            "rotation": [
+              0,
+              0,
+              -0.5,
+              0.8660253882408142
+            ],
+            "scale": [
+              0.03500000014901161,
+              0.09000000357627869,
+              0.02500000037252903
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "children": [
+            {
+              "active": true,
+              "children": [],
+              "name": "DefaultMaterial",
+              "path": "Root/Tick3/DefaultMaterial",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "name": "Tick3",
+          "path": "Root/Tick3",
+          "transform": {
+            "position": [
+              0.12399999797344208,
+              7.592809956632449e-18,
+              0.029999999329447746
+            ],
+            "rotation": [
+              0,
+              0,
+              -0.7071067690849304,
+              0.7071067690849304
+            ],
+            "scale": [
+              0.03500000014901161,
+              0.09000000357627869,
+              0.02500000037252903
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "children": [
+            {
+              "active": true,
+              "children": [],
+              "name": "DefaultMaterial",
+              "path": "Root/Tick4/DefaultMaterial",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "name": "Tick4",
+          "path": "Root/Tick4",
+          "transform": {
+            "position": [
+              0.10738714784383774,
+              -0.06199999898672104,
+              0.029999999329447746
+            ],
+            "rotation": [
+              0,
+              0,
+              -0.866025447845459,
+              0.4999999701976776
+            ],
+            "scale": [
+              0.03500000014901161,
+              0.09000000357627869,
+              0.02500000037252903
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "children": [
+            {
+              "active": true,
+              "children": [],
+              "name": "DefaultMaterial",
+              "path": "Root/Tick5/DefaultMaterial",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "name": "Tick5",
+          "path": "Root/Tick5",
+          "transform": {
+            "position": [
+              0.06199999898672104,
+              -0.10738714784383774,
+              0.029999999329447746
+            ],
+            "rotation": [
+              0,
+              0,
+              -0.9659258127212524,
+              0.2588190734386444
+            ],
+            "scale": [
+              0.03500000014901161,
+              0.09000000357627869,
+              0.02500000037252903
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "children": [
+            {
+              "active": true,
+              "children": [],
+              "name": "DefaultMaterial",
+              "path": "Root/Tick6/DefaultMaterial",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "name": "Tick6",
+          "path": "Root/Tick6",
+          "transform": {
+            "position": [
+              1.5185619913264897e-17,
+              -0.12399999797344208,
+              0.029999999329447746
+            ],
+            "rotation": [
+              0,
+              0,
+              -1,
+              -4.371138828673793e-8
+            ],
+            "scale": [
+              0.03500000014901161,
+              0.09000000357627869,
+              0.02500000037252903
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "children": [
+            {
+              "active": true,
+              "children": [],
+              "name": "DefaultMaterial",
+              "path": "Root/Tick7/DefaultMaterial",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "name": "Tick7",
+          "path": "Root/Tick7",
+          "transform": {
+            "position": [
+              -0.06199999898672104,
+              -0.10738714784383774,
+              0.029999999329447746
+            ],
+            "rotation": [
+              0,
+              0,
+              -0.9659258127212524,
+              -0.258819043636322
+            ],
+            "scale": [
+              0.03500000014901161,
+              0.09000000357627869,
+              0.02500000037252903
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "children": [
+            {
+              "active": true,
+              "children": [],
+              "name": "DefaultMaterial",
+              "path": "Root/Tick8/DefaultMaterial",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "name": "Tick8",
+          "path": "Root/Tick8",
+          "transform": {
+            "position": [
+              -0.10738714784383774,
+              -0.06199999898672104,
+              0.029999999329447746
+            ],
+            "rotation": [
+              0,
+              0,
+              -0.8660253882408142,
+              -0.5000000596046448
+            ],
+            "scale": [
+              0.03500000014901161,
+              0.09000000357627869,
+              0.02500000037252903
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "children": [
+            {
+              "active": true,
+              "children": [],
+              "name": "DefaultMaterial",
+              "path": "Root/Tick9/DefaultMaterial",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "name": "Tick9",
+          "path": "Root/Tick9",
+          "transform": {
+            "position": [
+              -0.12399999797344208,
+              -2.2778429869897346e-17,
+              0.029999999329447746
+            ],
+            "rotation": [
+              0,
+              0,
+              -0.7071067690849304,
+              -0.7071067690849304
+            ],
+            "scale": [
+              0.03500000014901161,
+              0.09000000357627869,
+              0.02500000037252903
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "children": [
+            {
+              "active": true,
+              "children": [],
+              "name": "DefaultMaterial",
+              "path": "Root/Tick10/DefaultMaterial",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "name": "Tick10",
+          "path": "Root/Tick10",
+          "transform": {
+            "position": [
+              -0.10738714784383774,
+              0.06199999898672104,
+              0.029999999329447746
+            ],
+            "rotation": [
+              0,
+              0,
+              -0.5000000596046448,
+              -0.8660253882408142
+            ],
+            "scale": [
+              0.03500000014901161,
+              0.09000000357627869,
+              0.02500000037252903
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "children": [
+            {
+              "active": true,
+              "children": [],
+              "name": "DefaultMaterial",
+              "path": "Root/Tick11/DefaultMaterial",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "name": "Tick11",
+          "path": "Root/Tick11",
+          "transform": {
+            "position": [
+              -0.06199999898672104,
+              0.10738714784383774,
+              0.029999999329447746
+            ],
+            "rotation": [
+              0,
+              0,
+              -0.2588191330432892,
+              -0.9659258127212524
+            ],
+            "scale": [
+              0.03500000014901161,
+              0.09000000357627869,
+              0.02500000037252903
+            ]
+          },
+          "type": "Entity"
+        }
+      ],
+      "id": "scene:hi:1b5a132b5a6277d6",
+      "materialParameters": {
+        "Scenes/Hi/Root/ClockDial/DefaultMaterial": {
+          "baseColor": [
+            0.9300000071525574,
+            0.9599999785423279,
+            0.9800000190734863
+          ],
+          "metallic": 0,
+          "opacity": 1,
+          "roughness": 0.5
+        },
+        "Scenes/Hi/Root/ClockHousing/DefaultMaterial": {
+          "baseColor": [
+            0.1899999976158142,
+            0.36000001430511475,
+            0.5600000023841858
+          ],
+          "metallic": 0,
+          "opacity": 1,
+          "roughness": 0.5
+        },
+        "Scenes/Hi/Root/ClockTrim/DefaultMaterial": {
+          "baseColor": [
+            0.5400000214576721,
+            0.6899999976158142,
+            0.8299999833106995
+          ],
+          "metallic": 0,
+          "opacity": 1,
+          "roughness": 0.5
+        },
+        "Scenes/Hi/Root/Tick0/DefaultMaterial": {
+          "baseColor": [
+            0.14000000059604645,
+            0.25,
+            0.3700000047683716
+          ],
+          "metallic": 0,
+          "opacity": 1,
+          "roughness": 0.5
+        },
+        "Scenes/Hi/Root/Tick1/DefaultMaterial": {
+          "baseColor": [
+            0.14000000059604645,
+            0.25,
+            0.3700000047683716
+          ],
+          "metallic": 0,
+          "opacity": 1,
+          "roughness": 0.5
+        },
+        "Scenes/Hi/Root/Tick10/DefaultMaterial": {
+          "baseColor": [
+            0.14000000059604645,
+            0.25,
+            0.3700000047683716
+          ],
+          "metallic": 0,
+          "opacity": 1,
+          "roughness": 0.5
+        },
+        "Scenes/Hi/Root/Tick11/DefaultMaterial": {
+          "baseColor": [
+            0.14000000059604645,
+            0.25,
+            0.3700000047683716
+          ],
+          "metallic": 0,
+          "opacity": 1,
+          "roughness": 0.5
+        },
+        "Scenes/Hi/Root/Tick2/DefaultMaterial": {
+          "baseColor": [
+            0.14000000059604645,
+            0.25,
+            0.3700000047683716
+          ],
+          "metallic": 0,
+          "opacity": 1,
+          "roughness": 0.5
+        },
+        "Scenes/Hi/Root/Tick3/DefaultMaterial": {
+          "baseColor": [
+            0.14000000059604645,
+            0.25,
+            0.3700000047683716
+          ],
+          "metallic": 0,
+          "opacity": 1,
+          "roughness": 0.5
+        },
+        "Scenes/Hi/Root/Tick4/DefaultMaterial": {
+          "baseColor": [
+            0.14000000059604645,
+            0.25,
+            0.3700000047683716
+          ],
+          "metallic": 0,
+          "opacity": 1,
+          "roughness": 0.5
+        },
+        "Scenes/Hi/Root/Tick5/DefaultMaterial": {
+          "baseColor": [
+            0.14000000059604645,
+            0.25,
+            0.3700000047683716
+          ],
+          "metallic": 0,
+          "opacity": 1,
+          "roughness": 0.5
+        },
+        "Scenes/Hi/Root/Tick6/DefaultMaterial": {
+          "baseColor": [
+            0.14000000059604645,
+            0.25,
+            0.3700000047683716
+          ],
+          "metallic": 0,
+          "opacity": 1,
+          "roughness": 0.5
+        },
+        "Scenes/Hi/Root/Tick7/DefaultMaterial": {
+          "baseColor": [
+            0.14000000059604645,
+            0.25,
+            0.3700000047683716
+          ],
+          "metallic": 0,
+          "opacity": 1,
+          "roughness": 0.5
+        },
+        "Scenes/Hi/Root/Tick8/DefaultMaterial": {
+          "baseColor": [
+            0.14000000059604645,
+            0.25,
+            0.3700000047683716
+          ],
+          "metallic": 0,
+          "opacity": 1,
+          "roughness": 0.5
+        },
+        "Scenes/Hi/Root/Tick9/DefaultMaterial": {
+          "baseColor": [
+            0.14000000059604645,
+            0.25,
+            0.3700000047683716
+          ],
+          "metallic": 0,
+          "opacity": 1,
+          "roughness": 0.5
+        }
+      },
+      "name": "Hi",
+      "rootCount": 15,
+      "sourcePath": "Sources/Scenes/Hi.usda",
+      "warnings": [],
+      "runtimeSceneKey": "Scenes/Hi"
+    }
+  ],
+  "schemaVersion": "0.1",
+  "scope": "bundle_scenes",
+  "source": "pack_editor_bundle",
+  "sourceTool": "export_bundle_scene_manifest",
+  "warnings": []
+}

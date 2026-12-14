@@ -1,0 +1,30 @@
+app:
+  name: "Spatial Timer"
+  slogan: "Start small. Make every second count."
+  description: "Spatial Timer brings a simple, readable timer into your space. A real 3D clock sits beside a native control panel, so you can glance at the hands and operate the timer without leaving the scene. Use the stopwatch for open-ended activities, or choose a 1, 5 or 10 minute countdown. Start, pause, resume and reset with clear buttons. The digital display shows elapsed or remaining time, and countdowns stop at zero with a brief completion cue. Timer state is stored locally and the app works offline, making it useful for short breaks, stretching and everyday focus sessions."
+  tags: ["vibelab_server_vibe_app_tag_utility"]
+  category: "application"
+  icon: "assets/icon.jpg"
+  landscape: "assets/landscape.png"
+  detail_images:
+    - "assets/detail-1.png"
+    - "assets/detail-2.png"
+    - "assets/detail-3.png"
+    - "assets/detail-4.png"
+    - "assets/detail-5.png"
+  videos:
+    - file: "assets/demo.mp4"
+      cover: "assets/demo-cover.png"
+
+version:
+  name: "V1.0.0"
+  notes: "Added a 3D clock with animated hands, stopwatch and 1/5/10 minute countdowns. Added Start, Pause, Resume and Reset controls, local timer-state recovery and a countdown completion cue."
+
+build:
+  repo_url: "https://github.com/bingxueyeah/spatial-timer"
+  repo_visibility: "public"
+  tech_stack: "android_spatial"
+  ai_tool: "Trae CLI"
+  ai_model: "GPT-6"
+  features: ["none"]
+  teammates: []

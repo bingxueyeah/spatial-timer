@@ -1,0 +1,13 @@
+# Spatial Timer validation
+
+The application builds with Spatial SDK 6.3.4, Gradle 8.13, AGP 8.13.2 and JDK 17. An isolated root assembleRelease build succeeded using new Gradle/Maven caches, public repositories, no private credentials and no Node/Editor executables. Later resource-only builds reused that validated cache.
+
+TimerEngine tests verify repeated start, pause/resume accumulation, reset, one-shot countdown completion and restart. Native Start/Pause/Reset and preset selection were executed through public Android accessibility actions. Paused digits remained unchanged during a two second observation. The real countdown reached 00:00.0, stopped, displayed Time is up and offered Restart. Fresh crash-buffer reads remained empty. Runtime A11Y audit discovered the 3D clock and native controls with zero errors.
+
+The actual Editor-authored 3D clock is visible in native front and side screenshots. The APK stores clock_body.bundle without ZIP compression and its bytes match the packaged source; the scene sidecar and runtime load key Scenes/Hi are present. The CLI app.bundle.verify command currently expects a Unity bundle signature and rejects Spatial ZIP bundles. This tooling failure is retained separately from the successful APK-storage check and actual native model loading.
+
+Original 1024 px two-layer P3 artwork passes file, circle and composite checks. Android layer/SDF arrays use foreground-to-background order and the release APK resolves all five resources. Five 2560 × 1440 runtime details, a runtime poster and a 52.828544 second H264/AAC operation video were prepared. The cover is the exact accepted video's two second frame. Raw sources remain local and unchanged. Sampled video frames and full decode checks complement the single start/stop recording provenance; human temporal viewing remains separate.
+
+Independent design review returned ready / pass for Revision 4 after repairing Web text line height, the icon gradient/material treatment and missing native depth evidence. Headset comfort, real-device sustained FPS and perceptual sound quality have not been measured. The optional performance advisory was skipped and does not change functional results.
+
+Publishing attempt: US Auth completed and Git HTTPS transport passed. The first Release add failed while reading upload credentials with NETWORK_TEMPORARY. The second add returned WRITE_OUTCOME_UNKNOWN in save_app, with write_outcome unknown and no app/version ID. Read-only state returned STATE_MISSING, and local state contains no trusted app ID. No further draft creation was attempted; the remote creation outcome remains unknown. All approved metadata and local media remain preserved for same-draft reconciliation.

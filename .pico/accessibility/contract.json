@@ -1,0 +1,33 @@
+{
+  "contractVersion": 1,
+  "packageName": "com.spatialcraft.spatialtimer",
+  "components": [
+    {
+      "contractId": "entity:fa0c53e3df68c87e",
+      "semanticAnchor": "fa0c53e3df68c87e",
+      "kind": "entity",
+      "source": {
+        "file": "app/src/main/java/com/spatialcraft/spatialtimer/content/ClockScene.kt",
+        "line": 65,
+        "endLine": 65,
+        "symbol": "ClockScene"
+      },
+      "semanticId": "timer.clock",
+      "label": "3D timer clock",
+      "runtimeSelector": {
+        "semanticId": "timer.clock"
+      },
+      "stateSources": [
+        "value"
+      ],
+      "actions": [],
+      "binding": {
+        "kind": "spatial",
+        "ownerExpression": "clock",
+        "sdkComponentDeclaration": true,
+        "sdkActionRegistration": true
+      }
+    }
+  ],
+  "unresolved": []
+}
